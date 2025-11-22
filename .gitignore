@@ -1,0 +1,15 @@
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+build/
+.idea/
+*.iml
+.gradle
+local.properties
+android/app/google-services.json
+.pub-cache/
+.pub/
+ios/Pods/
+.vscode/
+*.swp
